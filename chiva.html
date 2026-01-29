@@ -1,39 +1,96 @@
+<!--textfield=texto de mais de 1 linha-->
+<!--../.. volta Para a raiz do projeto-->
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/xavi.css">
     <title>Document</title>
 </head>
-<body>
-    <header>
-        <h1>Bem vindo a Chiva</h1>
-        <p>Essa e a cidade do mexico</p>
-    </header>
-    <nav>
-        <ul>
-            <li><a href="#"></a>Home</li>
-            <li><a href="#"></a>Sobre</li>
-            <li><a href="#"></a>Contatos</li>
-        </ul>
-    </nav>
-        <main>
-            <section>   
-                <h1>Cabecalho Seção 1</h1>
-                <p>Conteudo da seção 1</p>
-            </section>
-        <main>
-            <section>   
-                <h1>Cabecalho Seção 1</h1>
-                <p>Conteudo da seção 1</p>
-            </section>
-        
-        
-        </main>
-        </main>
-        <footer>
-            <p>Feito por <a href="">Jose Airton</a></p>
-        </footer>
 
-    </body>
+<body>
+
+    <!-- TOPO -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Contatos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <section class="conteudo">
+            <header class="cabecalho">
+            <h1>Cabeçalho Seção 1</h1>
+            <p>Conteúdo da seção 1</p>
+            </header>
+        </section>
+
+        <section class="conteudo">
+            <header class="cabecalho-conteudo">
+                <h1>Cabeçalho Seção 2</h1>
+            
+            <aside class="lateral">
+            <p><strong>Seção 2:</strong> Esta é a segunda seção do conteúdo principal.</p>
+            </aside>
+        </section>
+            </header>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <p>Feito por <a href="#">Jose Airton</a></p>
+
+        <form action="resultado.html" method="get">
+            <p>Primeira Entrada de Dados</p>
+
+            <label for="nome">Nome Completo</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="idade">Idade</label>
+            <input type="number" id="idade" name="idade" min="0" max="100" step="1" required>
+
+            <input type="submit" value="Enviar">
+            <label for="Paises">Paises</label>
+            <select name="paises" id="paises">
+                <option value="brasil">Brasil</option>
+                <option value="argentina">Argentina</option>
+                <option value="chile">Chile</option>
+                <option value="uruguai">Uruguai</option>
+                <option value="paraguai">Paraguai</option>
+                <option value="usa">Usa</option>
+                <option value="UE">União Europeia</option>
+            </select>
+            <input type="radio" id="sangue 0" name="sangue" value="O" checked>
+                <label for="Sangue">O</label>
+            <input type="radio" id="sangue A" name="sangue" value="A">
+                <label for="Sangue">A</label>
+            <input type="radio" id="sangue A+" name="sangue" value="A+">
+                <label for="Sangue">A+</label>
+            <input type="radio" id="sangue A-" name="sangue" value="A-">
+                <label for="Sangue">A-</label>
+            <input type="radio" id="sangue B" name="sangue" value="B">
+                <label for="Sangue">B</label>
+            <input type="radio" id="sangue B+" name="sangue" value="B+">
+                <label for="Sangue">B+</label>
+            <input type="radio" id="sangue B-" name="sangue" value="B-">
+                <label for="Sangue">B-</label>
+            <input type="radio" id="sangue AB" name="sangue" value="AB">
+                <label for="Sangue">AB</label>
+            <input type="radio" id="sangue AB+" name="sangue" value="AB+">
+                <label for="Sangue">AB+</label>
+            <input type="radio" id="sangue AB-" name="sangue" value="AB-"> 
+                <label for="Sangue">AB-</label>
+
+        </form>
+    </footer>
+
+
+</body>
 </html>
